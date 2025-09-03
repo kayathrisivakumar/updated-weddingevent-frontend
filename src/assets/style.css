@@ -1,0 +1,41 @@
+.events-page {
+  background-color: #fff5f7;
+  min-height: 100vh;
+  padding-top: 2rem;
+}
+
+.vendor-card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease-in-out;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  flex: 1;
+}
+
+/* Transparent navbar */
+.navbar-transparent {
+  background-color: transparent !important;
+  transition: background-color 0.3s ease;
+}
+
+/* Solid navbar for other pages */
+.navbar-solid {
+  background-color: #e49aa5 !important; /* Or any color you want */
+  transition: background-color 0.3s ease;
+}
+
+/* Optional: change link color for transparent navbar */
+.navbar-transparent .nav-link {
+  color: #ad1414 !important; /* White links over background image */
+}
+
+.navbar-solid .nav-link {
+  color: #b01c32 !important; /* Normal color for solid navbar */
+}

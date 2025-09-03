@@ -1,0 +1,120 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+}
+
+h2,
+h3,
+h4 {
+  font-family: 'Great Vibes', cursive;
+  color: #b76e79;
+}
+
+.btn-primary {
+  background-color: #b76e79 !important;
+  border-color: #b76e79 !important;
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Great Vibes', cursive;
+}
+
+
+.btn-primary {
+  background-color: #b76e79 !important;
+  border-color: #b76e79 !important;
+  font-weight: 600;
+  border-radius: 50px;
+}
+
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(44, 30, 30, 0.05);
+  transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+.form-control {
+  border-radius: 50px;
+}
+
+
+a {
+  text-decoration: none;
+}
+
+
+.events-page {
+  background-color: #fff5f7;
+  min-height: 100vh;
+  padding-top: 2rem;
+}
+
+
+.vendors-page {
+  background-color: #fff8f9;
+  min-height: 100vh;
+  padding-top: 2rem;
+}
+
+
+.budget-page {
+  background-color: #fffaf0;
+  min-height: 100vh;
+  padding-top: 2rem;
+}
+
+.budget-table {
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 15px;
+}
+
+
+.progress-bar {
+  border-radius: 10px;
+  font-weight: 600;
+  color: #fff;
+}
+
+
+.navbar {
+  background-color: #ef95a3 !important;
+}
+
+.navbar-brand {
+  font-family: 'Great Vibes', cursive;
+  color: #660f1c !important;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.nav-link {
+  color: #8a1123 !important;
+  font-weight: 600;
+  margin-right: 15px;
+}
+
+.nav-link:hover {
+  color: #187608 !important;
+}
